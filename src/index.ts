@@ -1,4 +1,4 @@
-export type { MarkerCluster, MarkerClusterDebugInfo, SpiderfyLeg } from './MarkerCluster';
+export type { MarkerCluster, MarkerClusterDebugInfo, SpiderfyLeg } from '@mapconductor/js-marker-clustering';
 export {
     MarkerClusterStrategy,
     DEFAULT_CLUSTER_RADIUS_PX,
@@ -13,12 +13,12 @@ export {
     type ClusterIconProvider,
     type ClusterIconProviderWithTurn,
     type MarkerClusterOptions,
-} from './MarkerClusterStrategy';
+} from '@mapconductor/js-marker-clustering';
 // レンダラ本体は js-sdk-core へ移した（プロバイダが MarkerRenderingSupport 経由で配るため、
 // プロバイダがクラスタリングパッケージに依存しないようにする必要がある）。
 // 旧名での import を壊さないよう別名で再エクスポートする。
 export { CollectorMarkerOverlayRenderer as ClusterMarkerOverlayRenderer } from '@mapconductor/js-sdk-core';
-export { MutableStateFlow, type StateFlow } from './StateFlow';
+export { MutableStateFlow, type StateFlow } from '@mapconductor/js-marker-clustering';
 export {
     MarkerClusterGroup,
     DEFAULT_SPIDERFY_LEG_COLOR,

@@ -16,13 +16,14 @@ import {
 import {
   useMapViewScope,
 } from '@mapconductor/js-sdk-react/internal';
-import type { MarkerCluster, MarkerClusterDebugInfo } from './MarkerCluster';
 import {
     MarkerClusterStrategy,
+    buildHullPolygonStates,
+    type MarkerCluster,
+    type MarkerClusterDebugInfo,
     type ClusterIconProvider,
     type ClusterIconProviderWithTurn,
-} from './MarkerClusterStrategy';
-import { buildHullPolygonStates } from './ClusterDebugHullPolygons';
+} from '@mapconductor/js-marker-clustering';
 
 /** Leg polyline defaults, matching `MarkerClusterGroupState` on Android. */
 export const DEFAULT_SPIDERFY_LEG_COLOR = '#666666';
