@@ -10,8 +10,11 @@ import {
     type NativeMapExtensionDescriptor,
     type NativeMapExtensionEvent,
 } from '@mapconductor/js-sdk-react/native';
-import type { MarkerCluster, MarkerClusterIconOptions } from './MarkerCluster';
-import type { ClusterIconProvider } from './MarkerClusterStrategy';
+import type {
+    MarkerCluster,
+    MarkerClusterIconOptions,
+    ClusterIconProvider,
+} from '@mapconductor/js-marker-clustering';
 
 export interface MarkerClusterGroupProps {
     markers?: MarkerState[];

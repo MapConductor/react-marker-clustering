@@ -2,7 +2,7 @@ export type {
     MarkerCluster,
     MarkerClusterDebugInfo,
     MarkerClusterIconOptions,
-} from './MarkerCluster';
+} from '@mapconductor/js-marker-clustering';
 export {
     DEFAULT_CLUSTER_RADIUS_PX,
     DEFAULT_MIN_CLUSTER_SIZE,
@@ -11,7 +11,7 @@ export {
     DEFAULT_CAMERA_DEBOUNCE_MILLIS,
     DEFAULT_ZOOM_ANIMATION_DURATION_MILLIS,
     type ClusterIconProvider,
-} from './MarkerClusterStrategy';
+} from '@mapconductor/js-marker-clustering';
 export {
     MarkerClusterGroup,
     type MarkerClusterGroupProps,
